@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="125"  src="https://cdn.jsdelivr.net/gh/MegEngine/MegSpot/src/renderer/assets/images/logo_256X256.png">
+  <img width="550"  src="./src/renderer/assets/images/big_logo_dark.png">
 </p>
 
 ## MegSpot
