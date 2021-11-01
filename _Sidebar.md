@@ -1,6 +1,6 @@
 <br>
 <p align='center'>
-<img src='https://cdn.jsdelivr.net/gh/MegEngine/MegSpot/src/renderer/assets/images/logo_256X256.png' width='250'/>
+<img width="550"  src="./src/renderer/assets/images/big_logo_dark.png">
 </p>
 
 <br>
