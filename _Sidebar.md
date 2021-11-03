@@ -1,6 +1,6 @@
 <br>
 <p align='center'>
-<img width="550"  src="https://cdn.jsdelivr.net/gh/MegEngine/MegSpot/src/renderer/assets/images/big_logo_dark.png">
+<img width="550"  src="https://tva1.sinaimg.cn/large/008i3skNly1gw1z8hxat3j32as0u0abv.jpg">
 </p>
 
 <br>
