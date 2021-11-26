@@ -19,6 +19,7 @@
 - [文件选择](https://github.com/MegEngine/MegSpot/wiki/文件选择)
   - [文件列表](https://github.com/MegEngine/MegSpot/wiki/文件列表)
   - [文件长廊](https://github.com/MegEngine/MegSpot/wiki/文件长廊)
+- [自定义文件排序](https://github.com/MegEngine/MegSpot/wiki/自定义文件排序)
 - [命令行操作](https://github.com/MegEngine/MegSpot/wiki/命令行操作)
 - [帮助视频](https://github.com/MegEngine/MegSpot/wiki/帮助视频)
 - [自动更新](https://github.com/MegEngine/MegSpot/wiki/自动更新)
