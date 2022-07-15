@@ -23,7 +23,8 @@
 - [文件选择](https://github.com/MegEngine/MegSpot/wiki/文件选择)
   - [文件列表](https://github.com/MegEngine/MegSpot/wiki/文件列表)
   - [文件长廊](https://github.com/MegEngine/MegSpot/wiki/文件长廊)
-    - [智能排序]
+    - 拖拽文件，实时改变排序
+    - 一键智能排序
 - 操作技巧
   - [拖拽添加文件或工作目录](https://github.com/MegEngine/MegSpot/wiki/拖拽添加)
 - [自定义文件排序](https://github.com/MegEngine/MegSpot/wiki/自定义文件排序)
