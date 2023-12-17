@@ -21,6 +21,7 @@
   - [视频预览](https://github.com/MegEngine/MegSpot/wiki/%E8%A7%86%E9%A2%91%E5%AF%B9%E6%AF%94#%E8%A7%86%E9%A2%91%E9%A2%84%E8%A7%88)
   - [视频截屏对比](https://github.com/MegEngine/MegSpot/wiki/%E8%A7%86%E9%A2%91%E5%AF%B9%E6%AF%94#%E8%A7%86%E9%A2%91%E6%88%AA%E5%B1%8F%E5%AF%B9%E6%AF%94)
   - [HEVC/H.265 视频硬解](https://github.com/MegEngine/MegSpot/wiki/HEVC-H.265-%E8%A7%86%E9%A2%91%E7%A1%AC%E8%A7%A3%E7%A0%81)
+  - [视频播放进度同步](https://github.com/MegEngine/MegSpot/wiki/%E8%A7%86%E9%A2%91%E6%92%AD%E6%94%BE%E8%BF%9B%E5%BA%A6%E5%90%8C%E6%AD%A5)
 - [RGB Viewer](https://github.com/MegEngine/MegSpot/wiki/RGB-Viewer)
 - [文件选择](https://github.com/MegEngine/MegSpot/wiki/文件选择)
   - [文件列表](https://github.com/MegEngine/MegSpot/wiki/文件列表)
